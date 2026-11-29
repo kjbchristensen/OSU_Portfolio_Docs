@@ -4,4 +4,4 @@ Data Structures, Oregon State University, Fall 2025\
 Project Title: HashMap\
 Implementation: Python
 
-Note: public project documentation is a work-in-progress
+Note: Project documentation under construction 
